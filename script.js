@@ -1,0 +1,11 @@
+let a= 10;
+let b= 5;
+let Area= a * b;
+console.log(Area);
+let Perimeter = 2 * (a + b);
+console.log(Perimeter);
+let l = 15;
+let w = 10;
+let h = 5;
+let Volume = l * w * h;
+console.log(Volume);
